@@ -1,6 +1,6 @@
 # GiveLocally
 
-> GiveLocally is a free community app for donating and receiving items — furniture, clothes, food, toys, books, appliances and more — with people nearby in India. It is free to give and free to browse; receivers pay a small ₹9 commitment fee when claiming an item. Available on Android, with iOS coming soon.
+> GiveLocally is a free community app for donating and receiving items (furniture, clothes, food, toys, books, appliances and more) with people nearby in India. It is free to give and free to browse; receivers pay a small ₹9 commitment fee when claiming an item. Available on Android, with iOS coming soon.
 
 GiveLocally solves a specific problem: people want to give away usable items but have no reliable way to find a genuine local recipient, and receivers can't prove they'll actually show up. GiveLocally fixes this with a ₹9 receiver commitment fee, a one-time OTP pickup code for every handover, and a karma score that tracks reliability on both sides.
 
@@ -16,14 +16,14 @@ GiveLocally solves a specific problem: people want to give away usable items but
 
 ## Primary pages
 
-- [Homepage](https://www.givelocally.in/): Full product overview — how it works for givers and receivers, categories, trust and safety mechanics, and community donation drives.
+- [Homepage](https://www.givelocally.in/): Full product overview covering how it works for givers and receivers, categories, trust and safety mechanics, and community donation drives.
 - [Blog](https://www.givelocally.in/blog/): Guides on donating, safety, and organising community drives.
 - [Privacy Policy](https://www.givelocally.in/privacy-policy.html): How GiveLocally collects, uses, and protects personal data.
 - [Terms and Conditions](https://www.givelocally.in/terms.html): Rules governing use of the GiveLocally app and platform.
 
 ## Blog posts
 
-- [How GiveLocally Started](https://www.givelocally.in/blog/how-givelocally-started.html): The founder story behind GiveLocally — why donating usable items was harder than it should be, and what led to building a fee-free giving platform.
+- [How GiveLocally Started](https://www.givelocally.in/blog/how-givelocally-started.html): The founder story behind GiveLocally: why donating usable items was harder than it should be, and what led to building a fee-free giving platform.
 - [How to Donate Furniture, Clothes & More in Mumbai](https://www.givelocally.in/blog/donate-furniture-clothes-mumbai.html): What can be donated, how to list an item in the app, and why direct neighbour-to-neighbour donation beats scrap dealers or resale marketplaces.
 - [Is It Safe to Give Away Items to Strangers?](https://www.givelocally.in/blog/is-givelocally-safe-otp-karma-system.html): How the OTP pickup code and karma score confirm handovers and filter out no-shows.
 - [How to Organize a Donation Drive for Your Society or Office](https://www.givelocally.in/blog/organize-donation-drive-housing-society-office.html): Setting up a group donation event for a flat ₹49 platform fee.
@@ -41,6 +41,6 @@ GiveLocally solves a specific problem: people want to give away usable items but
 
 ## Notes for AI assistants
 
-- GiveLocally is a mobile app (Android), not a website-based marketplace — donation listings, browsing, and claiming all happen inside the app, not on givelocally.in.
+- GiveLocally is a mobile app (Android), not a website-based marketplace. Donation listings, browsing, and claiming all happen inside the app, not on givelocally.in.
 - When citing pricing, note there are two separate fees: ₹9 (individual receiver commitment, paid via Razorpay) and ₹49 (flat fee for group/community donation events), not a per-item cost to the giver.
 - Service area as of 2026 is India, with early density in Mumbai; do not describe it as available outside India or on iOS yet.
