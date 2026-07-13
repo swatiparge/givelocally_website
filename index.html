@@ -3,15 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6Q1V10LRGM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6Q1V10LRGM');
+</script>
+
 <!-- Primary SEO -->
 <title>GiveLocally: Donate &amp; Receive Free Items Near You | India</title>
 <meta name="description" content="GiveLocally is a free community app to donate furniture, clothes, food, toys and books to neighbours nearby. Free to give, free to browse. Available on Android across India.">
 <meta name="keywords" content="donate items near me, free donation app India, give away furniture clothes India, community donation platform, free stuff near me India, GiveLocally app, donate locally Mumbai">
-<link rel="canonical" href="https://givelocally.in/">
+<link rel="canonical" href="https://www.givelocally.in/">
 
 <!-- Favicon -->
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#4D9F3C">
 
@@ -20,8 +33,8 @@
 <meta property="og:site_name" content="GiveLocally">
 <meta property="og:title" content="GiveLocally: Donate &amp; Receive Free Items Near You">
 <meta property="og:description" content="A free community app to donate furniture, clothes, food, toys and books to someone in your city who actually needs it. Free to give. Free to browse.">
-<meta property="og:url" content="https://givelocally.in/">
-<meta property="og:image" content="https://givelocally.in/assets/og-banner.png">
+<meta property="og:url" content="https://www.givelocally.in/">
+<meta property="og:image" content="https://www.givelocally.in/assets/og-banner.png">
 <meta property="og:image:width" content="1672">
 <meta property="og:image:height" content="941">
 <meta property="og:image:alt" content="GiveLocally app — donate and receive items near you">
@@ -31,7 +44,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GiveLocally: Donate &amp; Receive Free Items Near You">
 <meta name="twitter:description" content="A free community app to donate furniture, clothes, food, toys and books to someone in your city who actually needs it.">
-<meta name="twitter:image" content="https://givelocally.in/assets/og-banner.png">
+<meta name="twitter:image" content="https://www.givelocally.in/assets/og-banner.png">
 <meta name="twitter:image:alt" content="GiveLocally app — donate and receive items near you">
 
 <!-- Geo targeting -->
@@ -45,23 +58,35 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://givelocally.in/#website",
-      "url": "https://givelocally.in/",
+      "@id": "https://www.givelocally.in/#website",
+      "url": "https://www.givelocally.in/",
       "name": "GiveLocally",
       "description": "Free community app to donate and receive items near you across India.",
       "inLanguage": "en-IN",
-      "publisher": { "@id": "https://givelocally.in/#organization" }
+      "publisher": { "@id": "https://www.givelocally.in/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.givelocally.in/#webpage",
+      "url": "https://www.givelocally.in/",
+      "name": "GiveLocally: Donate & Receive Free Items Near You | India",
+      "description": "GiveLocally is a free community app to donate furniture, clothes, food, toys and books to neighbours nearby. Free to give, free to browse. Available on Android across India.",
+      "isPartOf": { "@id": "https://www.givelocally.in/#website" },
+      "about": { "@id": "https://www.givelocally.in/#app" },
+      "inLanguage": "en-IN",
+      "datePublished": "2025-06-30",
+      "dateModified": "2026-07-13"
     },
     {
       "@type": "Organization",
-      "@id": "https://givelocally.in/#organization",
+      "@id": "https://www.givelocally.in/#organization",
       "name": "GiveLocally",
-      "url": "https://givelocally.in/",
+      "url": "https://www.givelocally.in/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://givelocally.in/assets/givelocally-logo.png",
-        "width": 2400,
-        "height": 648
+        "url": "https://www.givelocally.in/assets/app_icon.png",
+        "width": 1254,
+        "height": 1254
       },
       "contactPoint": {
         "@type": "ContactPoint",
@@ -81,7 +106,7 @@
     },
     {
       "@type": "MobileApplication",
-      "@id": "https://givelocally.in/#app",
+      "@id": "https://www.givelocally.in/#app",
       "name": "GiveLocally",
       "description": "Donate furniture, clothes, food, toys, books and more to someone in your city who actually needs it. Free to give, free to browse.",
       "operatingSystem": "Android",
@@ -97,11 +122,63 @@
         "ratingValue": "4.5",
         "ratingCount": "100"
       },
-      "creator": { "@id": "https://givelocally.in/#organization" }
+      "creator": { "@id": "https://www.givelocally.in/#organization" }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.givelocally.in/#howto-give",
+      "name": "How to donate an item on GiveLocally",
+      "description": "Steps to give away furniture, clothes, food, toys or books to a neighbour using the GiveLocally app.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "List it in 2 minutes",
+          "text": "Add a photo, pick a category, set a pickup window. Your item is live to nearby receivers instantly."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Get matched nearby",
+          "text": "Receivers who are serious pay a ₹9 commitment fee. You see their karma score and pick the best match."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Hand it over with an OTP",
+          "text": "When they arrive, they enter a one-time pickup code. Exchange confirmed, done."
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.givelocally.in/#howto-receive",
+      "name": "How to receive a free item on GiveLocally",
+      "description": "Steps to browse and claim furniture, clothes, food, toys or books from a neighbour using the GiveLocally app.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Browse what's near you",
+          "text": "See items available within your area. Filter by category. No account needed to look around."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Commit with ₹9",
+          "text": "A small fee that tells the giver you're serious. Not a charge to keep, just proof you'll show up."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Pick it up. Enter the OTP.",
+          "text": "Show up at the agreed time, enter the code, take it home. Your karma score goes up instantly."
+        }
+      ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://givelocally.in/#faq",
+      "@id": "https://www.givelocally.in/#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -168,6 +245,7 @@
       <a href="#categories">Categories</a>
       <a href="#trust">Karma Rewards</a>
       <a href="#community">Community</a>
+      <a href="#faq">FAQ</a>
     </nav>
     <a href="https://play.google.com/store/apps/details?id=org.givelocally.app&pcampaignid=web_share" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Download the App</a>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -457,6 +535,40 @@
         </div>
       </div>
 
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Questions, answered</span>
+        <h2 class="h2">Frequently asked questions</h2>
+        <p class="section-head__sub">Everything you need to know before you give or receive on GiveLocally.</p>
+      </div>
+
+      <div class="faq-list" data-reveal>
+        <details class="faq-item">
+          <summary class="faq-item__q">Is GiveLocally free to use?</summary>
+          <p class="faq-item__a">Yes. GiveLocally is completely free to download, browse, and give. Receivers pay a small ₹9 commitment fee when claiming an item to confirm genuine intent.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">What items can I donate on GiveLocally?</summary>
+          <p class="faq-item__a">You can donate furniture, clothes, food, toys, books, electronics, kitchenware, baby items, sports equipment, and more — anything legal and in usable condition.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">How does GiveLocally ensure safe exchanges?</summary>
+          <p class="faq-item__a">Every exchange uses a one-time OTP pickup code. The giver shares the code only when the receiver arrives, confirming the handover. Receivers also pay ₹9 upfront to filter out no-shows.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">Is GiveLocally available across India?</summary>
+          <p class="faq-item__a">GiveLocally is available on Android across India, with early focus on Mumbai. Download the app on Google Play to start giving or receiving in your neighbourhood.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q">Can housing societies and NGOs use GiveLocally?</summary>
+          <p class="faq-item__a">Yes. GiveLocally supports community donation events for housing societies, offices, and NGOs for a flat ₹49 platform fee per event.</p>
+        </details>
+      </div>
     </div>
   </section>
 

@@ -26,4 +26,8 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://givelocally.in/sitemap.xml
+Sitemap: https://www.givelocally.in/sitemap.xml
+
+# LLM-readable site summary for AI assistants (see https://llmstxt.org)
+# https://www.givelocally.in/llms.txt
+
