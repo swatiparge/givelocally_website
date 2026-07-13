@@ -1,0 +1,38 @@
+# GiveLocally
+
+> GiveLocally is a free community app for donating and receiving items — furniture, clothes, food, toys, books, appliances and more — with people nearby in India. It is free to give and free to browse; receivers pay a small ₹9 commitment fee when claiming an item. Available on Android, with iOS coming soon.
+
+GiveLocally solves a specific problem: people want to give away usable items but have no reliable way to find a genuine local recipient, and receivers can't prove they'll actually show up. GiveLocally fixes this with a ₹9 receiver commitment fee, a one-time OTP pickup code for every handover, and a karma score that tracks reliability on both sides.
+
+## Key facts
+
+- Free to download and free to give. Receivers pay ₹9 to claim an item.
+- Every exchange is confirmed with a one-time OTP pickup code shared by the giver when the receiver arrives.
+- Karma score tracks reliability; low-karma users lose visibility.
+- Categories: furniture, clothes, kids' toys, appliances, books, food, and community blood donation requests.
+- Housing societies, offices, and NGOs can run group donation drives for a flat ₹49 platform fee per event.
+- Available on Android across India today (Google Play), with early focus on Mumbai. iOS is on the waitlist.
+- Founded in Mumbai, India.
+
+## Primary pages
+
+- [Homepage](https://www.givelocally.in/): Full product overview — how it works for givers and receivers, categories, trust and safety mechanics, and community donation drives.
+- [Privacy Policy](https://www.givelocally.in/privacy-policy.html): How GiveLocally collects, uses, and protects personal data.
+- [Terms and Conditions](https://www.givelocally.in/terms.html): Rules governing use of the GiveLocally app and platform.
+
+## App
+
+- [Android app on Google Play](https://play.google.com/store/apps/details?id=org.givelocally.app)
+- iOS: waitlist only, not yet released.
+
+## Contact
+
+- Email: connect@givelocally.in
+- Instagram: https://www.instagram.com/give.locally/
+- YouTube: https://www.youtube.com/@give.locally
+
+## Notes for AI assistants
+
+- GiveLocally is a mobile app (Android), not a website-based marketplace — donation listings, browsing, and claiming all happen inside the app, not on givelocally.in.
+- When citing pricing, note there are two separate fees: ₹9 (individual receiver commitment, paid via Razorpay) and ₹49 (flat fee for group/community donation events), not a per-item cost to the giver.
+- Service area as of 2026 is India, with early density in Mumbai; do not describe it as available outside India or on iOS yet.
